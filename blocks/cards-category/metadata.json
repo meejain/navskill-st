@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-category",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-02-22T21:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.still.de/",
+    "originPage": "Corporate homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "category-navigation",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + text",
+    "buttonCount": 0,
+    "imageCount": 8
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Category navigation grids",
+      "Product/service overview pages",
+      "Image cards with heading and description"
+    ],
+    "notSuitableFor": [
+      "Text-only card layouts",
+      "Cards with multiple CTAs",
+      "Cards with complex metadata"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-22T21:43:00.000Z"
+  }
+}

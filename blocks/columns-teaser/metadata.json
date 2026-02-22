@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-teaser",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-02-22T21:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.still.de/",
+    "originPage": "Corporate homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "content-teaser",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + text + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Image-text teasers with CTA",
+      "Feature highlights with image",
+      "Content promotion sections"
+    ],
+    "notSuitableFor": [
+      "Multi-column text-only layouts",
+      "Comparison tables",
+      "Data-heavy column layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-22T21:43:00.000Z"
+  }
+}

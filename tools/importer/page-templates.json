@@ -1,0 +1,32 @@
+{
+  "templates": [
+    {
+      "name": "still-homepage",
+      "urls": [
+        "https://www.still.de/"
+      ],
+      "description": "STILL corporate homepage with hero carousel, category cards grid, industry solutions teasers, news section, about section, and SEO text content",
+      "blocks": [
+        {
+          "name": "carousel-hero",
+          "instances": [
+            "section.content-stage-slideshow"
+          ]
+        },
+        {
+          "name": "cards-category",
+          "instances": [
+            ".content-category-teaser"
+          ]
+        },
+        {
+          "name": "columns-teaser",
+          "instances": [
+            ".content-campaign-teaser",
+            ".news-feed__col .content-teaser-2"
+          ]
+        }
+      ]
+    }
+  ]
+}
