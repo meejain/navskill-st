@@ -1,0 +1,39 @@
+{
+  "variantName": "carousel-hero",
+  "baseBlock": "carousel",
+  "version": "1.0.0",
+  "created": "2026-02-22T21:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.still.de/",
+    "originPage": "Corporate homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "homepage-hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + text + CTA",
+    "buttonCount": 1,
+    "imageCount": 9
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "Homepage hero sections",
+      "Landing pages with multiple promotions",
+      "Full-width image carousels with overlaid text"
+    ],
+    "notSuitableFor": [
+      "Simple image galleries without text",
+      "Product detail carousels",
+      "Thumbnail-based slideshows"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-22T21:43:00.000Z"
+  }
+}
